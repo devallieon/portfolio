@@ -1,0 +1,51 @@
+.section-aboutme {
+  align-items: center;
+  margin-left: 14px;
+  margin-top: 10px;
+  text-align: left;
+  max-width: 480px;
+  width: 100%;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 5px;
+  margin-bottom: 50px;
+}
+.section-aboutme.code-comment{
+  color: var(--accent-color);
+  opacity: 55%;
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 8px; 
+  text-align: center;
+}
+.section-aboutme h2 {
+  font-family: 'Tektur';
+  text-align: center;
+  font-size: 1.9rem;
+  color: var(--text-primary02);
+  margin-bottom: 5px;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 4px;
+}
+.section-aboutme p {
+  align-items:  center;
+  color: var(--text-secondary);
+  font-size: 0.99rem;
+  line-height: 1.6;
+  margin-bottom: 6px;
+  padding-top: 20px;
+}
+.section-aboutme .grifado, #negrito01 {
+  color: var(--text-primary);
+}
+.sobre-mim-secao,.grifadocoffee{
+  color: rosybrown;
+}
+.section-aboutme a {
+  color: var(--accent-color);
+  text-decoration: underline none;
+  font-weight: 500;
+  -webkit-tap-highlight-color: transparent;
+}
+.section-aboutme a:hover {
+  opacity: 0.8;
+}
